@@ -1,0 +1,10 @@
+numpy
+scipy
+geopandas
+shapely
+rasterio
+pyproj
+opencv-python
+scikit-image
+fiona
+pandas
